@@ -1,0 +1,116 @@
+/* NAVBAR CONTAINER */
+nav {
+  display: flex;
+  justify-content: space-between; /* logo left, links center/right */
+  align-items: center;
+  padding: 30px 40px;
+  /* background: #111; */
+  /* color: rgb(248, 244, 244); */
+}
+/* Navbar dark/light mode */
+nav .light{
+    color: #090909;
+}
+nav .dark{
+    color: #f4eeee;
+}
+.htabs .dark a {
+  background: #111;
+  color: white;
+  transition: background 0.4s ease, color 0.4s ease;
+}
+body.dark .nav a {
+  background: #ffffff;
+  color: #111;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  transition: background 0.4s ease, color 0.4s ease;
+}
+/* 🌙 Dark Mode Links */
+body.dark .htabs a {
+  color: #ffffff;
+}
+
+/* ☀️ Light Mode Links */
+body.light .htabs a {
+  color: #111111;
+}
+
+
+body.light .htabs a:hover{
+  color: #111;
+  border-bottom: 2px solid #ff9900;
+  padding-bottom: 3px;
+  color: #ff9900;
+  transform: translateY(-2px);
+}
+
+body.dark .htabs a:hover {
+  color: white;
+  border-bottom: 2px solid #ff9900;
+  padding-bottom: 3px;
+  color: #ff9900;
+  transform: translateY(-2px);
+}
+
+.mode {
+  transition: color 0.4s ease;
+}
+
+/* Light Mode Logo Color */
+body.light .mode {
+  color: #111;   /* dark text for light background */
+}
+
+/* Dark Mode Logo Color */
+body.dark .mode {
+  color: #ffffff; /* white text for dark background */
+}
+
+
+/* LOGO TEXT */
+nav h2 {
+  /* color: #ede2e2; */
+  margin: 0;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+/* TABS CONTAINER */
+.htabs {
+  display: flex;
+  gap: 10px;              /* space between links */
+  align-items: center;
+}
+
+/* NAV LINKS */
+.htabs a {
+  text-decoration: none;
+  color: rgb(5, 5, 5);
+  font-size: 16px;
+  font-weight: 500;
+  transition: color 0.3s ease, transform 0.2s ease;
+}
+
+
+/* HOVER EFFECT */
+.htabs a {
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease, transform 0.2s ease;
+}
+
+
+
+/* 📱 MOBILE RESPONSIVE */
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    gap: 7px;
+    text-align: center;
+  }
+
+  .htabs {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}

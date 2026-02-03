@@ -1,0 +1,19 @@
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+a {
+  /* color: white; */
+  text-decoration: none;
+  margin: 0 10px;
+}
+
+button {
+  padding: 8px 15px;
+  background: #ff9900;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
